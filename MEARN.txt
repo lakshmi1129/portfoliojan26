@@ -1,0 +1,140 @@
+-------------------------------------------------------------------------------------------------------
+                                    MEARN STACK
+-------------------------------------------------------------------------------------------------------
+
+
+HTML
+-------------
+1. MArkup language
+2. HTML - Display the contants in WEBPAGE
+3. HTML DOCUMENTS - Colection of html Elements  
+    - HTML ELEMENTS:  Starting tag - content - ending tag
+        - Tags : <data>
+        - Starting Tag: <tagName>
+        - Ending Tag: </tagName>
+        eg: <tagName> Content..... </tagName>
+    - Structureof HTML
+        <html>
+            <head>
+                <title></title>
+            </head>
+            <body>
+                contents to be displayes in webpage
+            </body
+        </html>
+4. latest Version of HTMl: 5
+5. Basic Tags : used to display content in webpage
+    - Heading Tag : h1-h6 tags
+    - Paragraph Tag : p tag
+    - Text formatting tag : mark tag, b tag, em tag ( i tag), s tag, sup tag , sub tag
+    - anchor tags : a tag
+    - Break a line in browser : br tag
+    - list : 
+        - Ordered list : ol tag, li tag
+        - Unorderd list : ul tag , li tag
+        - Description List : dl tag, dt tag, , dd tag
+    - Table: table tag, thead tag, tbody, tr tag, td- th tag
+    - IMage: img tags- Attribute -src, alt
+         - Video - video tag
+    - Container Tags:
+        - div tag
+        - section tag
+        - article tag
+    - Form - form tag 
+        - label
+        - input - attribute type - text,password,number,date,file,radio,checkbox,button,range....
+        - textarea
+        - dropdown - select, options
+        - button
+6. Tags can classify according to its display in browser
+    - Block Elements : tag take entire width of browser to display content
+    - Inline Elements : tag tak e only space of content to display in browser
+7. Embed data from a site : iframe
+8. Smantic Tags : Decribes its meaning to both browser and developer
+    - header tag
+    - nav tag
+    - section tag
+    - article tag
+    - aside tag
+    - footer tag
+
+
+CSS - Cascading style Sheet
+---------------------------------
+
+1. used to give style to HTMl Elements
+2. Ways to apply css in HTML Elements
+    - Inline CSS  : Use 'style' attribute
+        - syntax: style = "property:value;"
+    - Internal CSS : use style tag
+        - syntax : <style>
+                        selectors{
+                            property:value;
+                        }
+                   </style>
+    - External CSS : use External file, we have to link css file to html file
+        - syntax: selectors{
+            property:value
+        }
+3. CSS Selectors : used for selecting html elemts to css file.
+    - Tag Name : p,h1,img....
+    - id : # symbol
+    - class : . symbol
+    - Universal selector : *
+    - CSS Combinators
+        - Grouping Selectors - , symbol
+        - Descendant Selector:  using space
+        - Child Selector : > symbol
+        - Sibling Selector : use ~
+        - immediate Sibling selector - + symbol
+4. Box Model : Margin, padding, border
+5. CSS Properties:
+    - Float: float Elements in left or right
+    - Position: control position of elements in html
+        - default : static
+        - Fixed
+        - Relative
+        - Absolute
+        - sticky
+    - z-index : setting priority to the elements
+    - Flexbox : used to arrange html elemts in either row/column.
+        - flex-container(parent tag) : parent tag which hold elements that to be arranged as row/ column, apply flex to the parent.
+    - GRID : used to display elements in row and column, where user can fix column width.
+       - Grid-container: display as Grid
+                        eg: display:grid
+            - grid-template-column / row : used to set width of column /row
+                - to repeat the same width: 
+                        grid-template-column: repeat(no.of columns,unit of width)
+            - gap : used to set space between row/column
+        - Grid-items:
+    
+6. Pseudo Class : A CSS pseudo-class is a keyword that can be added to a selector, to define a style for a special state of an element.
+    Syntax: selector:pseudo-class-name {
+                    CSS properties
+                    }
+7. Linear Gradient : A linear gradient defines a color transition that goes in a straight line, it can go down, up, to left, to right, or diagonally.  A linear gradient requires at least two color stops. Color stops are the colors you want to render smooth transitions among. You can also set a starting point and a direction (or an angle) along with the gradient effect.
+
+   Syntax: background-image: linear-gradient(direction, color-stop1, color-stop2, ...);
+8. CSS Animations: When you specify CSS styles inside the @keyframes rule, the animation will gradually change from the current style to the new style at certain times. An animation lets an element gradually change from one style to another.
+    - Animation libraries:
+        - animate : Only when page loads:  https://animate.style/
+        - AOS animation: scrolling animation: https://michalsnik.github.io/aos/
+        - Locomotive scroll :
+
+
+ Web Hosting....
+ ------------------------
+ 1. Netlify
+ 2. Github pages
+ 3. Vercel
+
+
+ -------------------------------------
+            GIT & Github
+ ---------------------------------------
+
+ 1. Git:  Used to control version of a code.
+ 2. GIt Commands:
+        - git status: uses to check status of git inside folder.
+        - git init: used to create/initiate git respository in a folder.
+        - git add . : used to track all untracked files to git

@@ -138,3 +138,4 @@ CSS - Cascading style Sheet
         - git status: uses to check status of git inside folder.
         - git init: used to create/initiate git respository in a folder.
         - git add . : used to track all untracked files to git
+        - git commit -m "message" : used to store / save tracked files to git.
